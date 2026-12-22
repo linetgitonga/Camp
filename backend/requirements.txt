@@ -1,0 +1,16 @@
+Django==5.0.6
+djangorestframework==3.15.1
+djangorestframework-simplejwt==5.3.1
+django-cors-headers==4.3.1
+dj-database-url==2.1.0
+django-redis==5.4.0
+celery==5.3.6
+redis==5.0.3
+gunicorn==22.0.0
+django-prometheus==2.3.1
+django-deploy-probes==0.1.0
+psycopg[binary]==3.2.2
+ruff==0.5.0
+pytest==8.2.1
+pytest-django==4.8.0
+pytest-cov==5.0.0

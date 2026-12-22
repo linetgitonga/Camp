@@ -1,0 +1,17 @@
+{
+  "title": "Django Overview",
+  "panels": [
+    {
+      "title": "HTTP requests",
+      "type": "timeseries",
+      "targets": [{ "expr": "sum(rate(django_http_requests_total[5m]))" }]
+    },
+    {
+      "title": "HTTP 5xx rate",
+      "type": "timeseries",
+      "targets": [
+        { "expr": "sum(rate(django_http_responses_total_by_status_total{status=~\"5..\"}[5m]))" }
+      ]
+    }
+  ]
+}
